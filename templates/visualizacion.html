@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXO-Planetary</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styless.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>EXO-Planetary</h1>
+    </header>
+
+    <main>
+        <!-- Bloque 1: Subir CSV -->
+        <div class="container">
+            <section>
+                <h2>Subir archivo CSV</h2>
+                <form method="POST" enctype="multipart/form-data">
+                    <input type="file" name="file" class="form-control">
+                    <button type="submit" class="btn">Procesar CSV</button>
+                </form>
+            </section>
+        </div>
+
+        <!-- Bloque 2: Resultados -->
+        <div class="container">
+            <section>
+                <h2>Resultados de las predicciones</h2>
+                {% if tabla %}
+                    <div class="table-container">
+                        {{ tabla|safe }}
+                    </div>
+                {% else %}
+                    <p>No se han subido datos aún.</p>
+                {% endif %}
+            </section>
+        </div>
+
+        <!-- Bloque 3: Navegar a otra pantalla -->
+        <div class="container">
+            <section>
+                <h2>Navegar a otra pantalla</h2>
+                <button id="navigateButton" onclick="window.location.href='otra-pantalla.html'">Ir a otra pantalla</button>
+            </section>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

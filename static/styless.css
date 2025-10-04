@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f0f4f8;
+    color: #333;
+    background-image: url('fondo_index.jpg'); /* Nombre exacto de tu archivo */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+h2 {
+    color: #624880; /* Cambia el código de color según lo que necesites */
+}
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.container {
+    width: 200px;
+    height: 300px;
+    background-color: rgba(255, 255, 255, 0.1); /* Tono morado con transparencia */
+    backdrop-filter: blur(15px); /* Más desenfoque */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Borde morado más sutil */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidad */
+    border-radius: 25px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+
+.input-section, .result-section {
+    background-color: rgba(255, 255, 255, 0.1); /* Más transparente */
+    backdrop-filter: blur(15px); /* Más desenfoque */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Ajuste del borde */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidad */
+    padding: 1.5rem; /* Espaciado interno */
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+}
+
+input[type="number"], input[type="file"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.3rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 1rem;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#prediction {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+#planetCanvas {
+    margin-top: 1rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
